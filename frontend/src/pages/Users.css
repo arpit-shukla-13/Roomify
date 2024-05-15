@@ -1,0 +1,18 @@
+.viewusers-base{
+    background-image: url(D:\Roomify\frontend\public\images\pexels-olly-927022.jpg);
+    background-size: 100% 100%;
+    box-sizing: border-box;
+    height: 100vh;
+    padding: 240px 0;
+}
+
+.viewusers-main{
+    background-color: rgba( 0,  0,  0,  0.5);
+    border-radius: 50px;
+    color: #ffc;
+}
+.user-data{
+    font-size: 40px;
+    font-weight: bold;
+    background-color: rgb(255, 240, 240, 0.1);
+}

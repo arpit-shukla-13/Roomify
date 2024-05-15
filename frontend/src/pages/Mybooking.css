@@ -1,0 +1,21 @@
+.mybooking-main{
+    
+    border-radius: 20px;
+    width: 90%;
+    padding: 20px;
+}
+
+.mybooking-base{
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.614);
+    height: 100vh;
+    width: 100%;
+  
+}
+
+.mybookingbase-image{
+    margin-top:  0;
+    background: url(D:\Roomify\frontend\public\images\pexels-pixabay-276528.jpg);
+    height: 100vh;
+    background-size: 100% 100%;
+}
