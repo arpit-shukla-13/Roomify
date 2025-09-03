@@ -47,9 +47,7 @@ function App() {
                 <Route path={"/editbooking/:id"} element={<Editbooking/>}/>
                 <Route path="/viewfeedback" element={<Viewfeedback/>}/>
     </Route>
-   
-
-            
+    
                 <Route path='/' element={<Home/>}/>
                 <Route path='/adminlogin' element={<Adminogin/>}/>
                 <Route path='/usersignin' element={<Usersignin/>}/>
